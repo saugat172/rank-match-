@@ -1,0 +1,11 @@
+2,1.5,saugat
+2,2.0,saugat
+2,2.5,samod
+2,6.0,alex
+2,8.5,Computer
+2,9.5,Computer
+2,13.0,karan
+3,5.7,saugat
+3,14.0,alex
+4,2.0,Computer
+4,12.0,sam
